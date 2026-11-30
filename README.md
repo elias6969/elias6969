@@ -1,22 +1,81 @@
-![header](https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=200&section=header&text=Hi%2C%20I%27m%20Elias%20👋&fontSize=50&animation=scaleIn&fontAlignY=35&desc=A%20juniour%20fullstack%20developer%20with%20a%20strong%20passion%20in%20tech&descSize=20&descAlignY=55&descAlign=50)
+<p align="center">
+  <img src="assets/hero.png" alt="Elias Rezai. Software developer in Gothenburg. Full stack and C++ graphics, on an Aero desktop.">
+</p>
 
+<p align="center">
+  <a href="https://github.com/elias6969"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-0C52CD?style=for-the-badge&logo=github&logoColor=white"></a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/elias-rezai-523035210/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0C52CD?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+</p>
 
-![](https://capsule-render.vercel.app/api?type=venom&height=150&text=%20Tech%20Stack&fontSize=40&color=0:00FFFF,100:1E90FF&stroke=1E90FF)
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=plastic&logo=c&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=plastic&logo=csharp&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=plastic&logo=c%2B%2B&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=plastic&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=plastic&logo=python&logoColor=ffdd54) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=plastic&logo=php&logoColor=white) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=plastic&logo=gnu-bash&logoColor=white) ![AssemblyScript](https://img.shields.io/badge/assembly%20script-%23000000.svg?style=plastic&logo=assemblyscript&logoColor=white) ![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=plastic&logo=go&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=plastic&logo=css3&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=plastic&logo=react&logoColor=%2361DAFB) ![OpenGL](https://img.shields.io/badge/OpenGL-%23FFFFFF.svg?style=plastic&logo=opengl) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=plastic&logo=amazon-aws&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=plastic&logo=google-cloud&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=plastic&logo=microsoftazure&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=plastic&logo=postgresql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=plastic&logo=sqlite&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=plastic&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=plastic&logo=mysql&logoColor=white) ![Blender](https://img.shields.io/badge/blender-%23F5792A.svg?style=plastic&logo=blender&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=plastic&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=plastic&logo=figma&logoColor=white) ![nVIDIA](https://img.shields.io/badge/nVIDIA-%2376B900.svg?style=plastic&logo=nVIDIA&logoColor=white) ![OpenGL](https://img.shields.io/badge/OpenGL-white?logo=OpenGL&style=plastic) ![Unity](https://img.shields.io/badge/unity-%23000000.svg?style=plastic&logo=unity&logoColor=white) ![Unreal Engine](https://img.shields.io/badge/unrealengine-%23313131.svg?style=plastic&logo=unrealengine&logoColor=white)
+Software developer in Gothenburg. I trained in .NET at Teknikhögskolan, and in system development at LBS Kreativa Gymnasiet. Frontend internship at DirSys, AI product internship at Klarr AB, and a chat backend built as a freelancer.
 
-![](https://capsule-render.vercel.app/api?type=venom&height=150&text=%20GitHub%20Stats&fontSize=40&color=0:32CD32,100:006400&stroke=006400)
-![](https://github-readme-stats.vercel.app/api?username=elias6969&theme=neon&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=elias6969&theme=neon&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=elias6969&theme=neon&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+School and work have been the web: React, TypeScript, Node.js, REST, and PostgreSQL, with ASP.NET Core when the backend is C#. On my own time I write C++ with OpenGL, GLSL, and ImGui.
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=elias6969&theme=neon&no-frame=false&no-bg=true&margin-w=4)
+I run Arch Linux with Hyprland and Kitty. When I follow a tutorial, docs, or an AI suggestion, I stop and figure out why the code is written that way before I keep it.
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=vetical&theme=tokyonight)
+<p align="center">
+  <img src="assets/stack.png" alt="Stack. Graphics: C++, OpenGL, GLSL, ImGui, CMake. Web: C#, .NET, TypeScript, React, Node.js, PostgreSQL. Also Python, Java, Spring, Bash, and Linux.">
+</p>
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=elias6969&limit=5&theme=neon&combine_all_yearly_contributions=true)
+## Selected work
 
----
-[![](https://visitcount.itsvg.in/api?id=elias6969&icon=2&color=0)](https://visitcount.itsvg.in)
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/elias6969/Pigeon-Engine"><strong>Pigeon Engine</strong></a><br>
+A graphics engine in C++ and OpenGL. Scene editor, model import, shaders, and experiments with particles and voxels. Still in development.
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/elias6969/render-bench"><strong>Render Bench</strong></a><br>
+Degree project. Compares naive draw calls, instancing, and batching in OpenGL, out to 50,000 objects, with CSV export and Python charts.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/elias6969/Pigeon-Audio"><strong>Pigeon Audio</strong></a><br>
+A Linux music visualizer. FFTW reads the frequencies, OpenGL and GLSL draw them, ImGui runs the settings.
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/elias6969/Chatbattles"><strong>Chatbattles</strong></a><br>
+A C++ game that reacts to TikTok Live. A Node.js service forwards events over WebSockets, and the client renders them with raylib.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/elias6969/HealthCare-AB"><strong>HealthCare AB</strong></a><br>
+Team booking system. ASP.NET Core, PostgreSQL, React, JWT, role-based access, tests, and GitHub Actions.
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/elias6969/PigeonDrive"><strong>PigeonDrive</strong></a><br>
+File and folder API. Upload, download, folders, JWT, and ownership checks so users only reach their own data.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/elias6969/Pigeon-Forge"><strong>Pigeon Forge</strong></a><br>
+A wxWidgets desktop app that stamps out new C++ projects from templates, folders, and CMake files included.
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/elias6969/Travel-planner"><strong>Travel Planner</strong></a><br>
+Spring Boot and React. Search a city and get weather, currency, and a map.
+</td>
+</tr>
+</table>
+
+Also on the desk: [PipBoy UI](https://github.com/elias6969/PipBoyUi), an OpenGL interface with FreeType text, and [Pigeon Filter](https://github.com/elias6969/Pigeon-Filter), image filters in C++ compiled to WebAssembly.
+
+## GitHub
+
+<p align="center">
+  <img alt="GitHub stats for elias6969" src="https://github-readme-stats.vercel.app/api?username=elias6969&show_icons=true&border_radius=8&bg_color=ece9d8&title_color=0A246A&text_color=0A1628&icon_color=0C52CD&border_color=0842C4&ring_color=0C52CD&include_all_commits=true&count_private=true&custom_title=Desk">
+  <img alt="Top languages for elias6969" src="https://github-readme-stats.vercel.app/api/top-langs/?username=elias6969&layout=compact&border_radius=8&bg_color=ece9d8&title_color=0A246A&text_color=0A1628&border_color=0842C4&langs_count=8&include_all_commits=true&count_private=true&custom_title=Languages">
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/elias6969/elias6969/output/snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/elias6969/elias6969/output/snake.svg">
+    <img alt="Snake moving across Elias Rezai's GitHub contribution graph" src="https://raw.githubusercontent.com/elias6969/elias6969/output/snake.svg">
+  </picture>
+</p>
