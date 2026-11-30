@@ -5,7 +5,6 @@
 <p align="center">
   <a href="https://github.com/elias6969"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-0C52CD?style=for-the-badge&logo=github&logoColor=white"></a>
   &nbsp;
-  <a href="https://www.linkedin.com/in/elias-rezai-523035210/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0C52CD?style=for-the-badge&logo=linkedin&logoColor=white"></a>
 </p>
 
 Software developer in Gothenburg. I trained in .NET at Teknikhögskolan, and in system development at LBS Kreativa Gymnasiet. Frontend internship at DirSys, AI product internship at Klarr AB, and a chat backend built as a freelancer.
